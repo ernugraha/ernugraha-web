@@ -20,8 +20,8 @@ author: ernugraha
 ###############################################
 
 navbar-links:
-  Guides: "guides"
   Posts: "posts"
+  Guides: "guides"
   About Me: "about"
 
 ################
