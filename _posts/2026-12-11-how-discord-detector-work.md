@@ -11,6 +11,18 @@ cover-img: /assets/img/os/dc.png
 
 # How Dummy Processes Work for Game Detection
 
+### Table of Content
+- [How Dummy Processes Work for Game Detection](#how-dummy-processes-work-for-game-detection)
+    - [Table of Content](#table-of-content)
+  - [1. How the detector works](#1-how-the-detector-works)
+  - [2. Why `exec -a` does not work](#2-why-exec--a-does-not-work)
+  - [3. Why copying the binary works](#3-why-copying-the-binary-works)
+  - [4. Why use `sleep`](#4-why-use-sleep)
+  - [5. Finding the executable name](#5-finding-the-executable-name)
+  - [6. Complete Workflow](#6-complete-workflow)
+  - [7. Cleanup](#7-cleanup)
+  - [8. Limitations](#8-limitations)
+
 ## 1. How the detector works
 
 The detector periodically scans running processes and matches their executable names against a list of known games.
