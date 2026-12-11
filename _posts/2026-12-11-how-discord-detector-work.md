@@ -5,7 +5,6 @@ subtitle: Discord (linux) shows what you're playing, but how does it know? I bui
 tags: [linux, software]
 author: ernugraha
 cover-img: /assets/img/os/dc.png
-mermaid: true
 ---
 {: .box-warning}
 **Caution:** This may violate Discord ToS, so do it at your own risk.
@@ -60,14 +59,20 @@ Replace `endfield` with the keyword for another game.
 
 ## 6. Complete Workflow
 
-```mermaid
+<pre class="mermaid">
 flowchart TD
 A[Copy 'sleep' binary] --> B[Rename to match game executable]
 B --> C[Run in the background]
 C --> D[Detector scans /proc]
 D --> E[Name matches the game list]
 E --> F[Display name and icon]
-```
+</pre>
+
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({ startOnLoad: false, theme: 'dark' });
+  await mermaid.run({ querySelector: 'pre.mermaid' });
+</script>
 
 ## 7. Cleanup
 
