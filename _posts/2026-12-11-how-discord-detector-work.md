@@ -12,8 +12,6 @@ cover-img: /assets/img/os/dc.png
 # How Dummy Processes Work for Game Detection
 
 ### Table of Content
-- [How Dummy Processes Work for Game Detection](#how-dummy-processes-work-for-game-detection)
-    - [Table of Content](#table-of-content)
   - [1. How the detector works](#1-how-the-detector-works)
   - [2. Why `exec -a` does not work](#2-why-exec--a-does-not-work)
   - [3. Why copying the binary works](#3-why-copying-the-binary-works)
